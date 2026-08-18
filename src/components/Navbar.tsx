@@ -33,7 +33,7 @@ export default function Navbar() {
           ))}
           <li>
             <a
-              href="/resume.pdf"
+              href={`${import.meta.env.BASE_URL}resume.pdf`}
               target="_blank"
               rel="noreferrer"
               className="rounded-full border border-white/10 bg-metal-800/60 px-3 py-1.5 text-metal-100 transition-colors hover:border-ember-500/50"
